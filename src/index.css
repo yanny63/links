@@ -86,6 +86,12 @@ h1 {
 .button:hover {
   background-color: var(--button-hover);
 }
+.disabled {
+  cursor: not-allowed;
+}
+.disabled:hover {
+  background-color: var(--button);
+}
 
 .button-border {
   background-color: var(--bg);
