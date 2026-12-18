@@ -82,8 +82,8 @@ function App() {
       <AnimatePresence>
         { previewOpen &&
         <motion.div onClick={(e) => {handleOverlayClick(e)}} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }} className='overlay'>
-          <img style={mockup === 0 ? { zIndex: 1 } : { zIndex: 0 } } className='phone-mockup' src='../assets/Screenshot_2026-12-14-13-51-04-052_com.android.chrome-edit-portrait.png' alt='' />
-          <img style={mockup === 1 ? { zIndex: 1 } : { zIndex: 0 } } className='phone-mockup' src='../assets/Screenshot_2026-12-14-13-51-21-742_com.android.chrome-edit-portrait.png' alt='' />
+          <img style={mockup === 0 ? { zIndex: 1 } : { zIndex: 0 } } className='phone-mockup' src='/assets/lastpushdumbbell.png' alt='' />
+          <img style={mockup === 1 ? { zIndex: 1 } : { zIndex: 0 } } className='phone-mockup' src='/assets/lastpushexercises.png' alt='' />
         </motion.div> }
       </AnimatePresence>
     </>
