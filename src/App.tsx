@@ -24,7 +24,7 @@ function App() {
           <div className='inner'>
             <h2>Lexi</h2>
             <p>Dictionary and flashcards in one place. Look up a word, save it and practice with flashcards</p>
-            <a className='button' download={"Lexi"} href="https://expo.dev/artifacts/eas/bLlbca1SmlMclD8_yzVpJ6JRKAU_XGZj_nYXAOUtja8.apk">Download for Android</a>
+            <a className='button' download={"Lexi"} href="https://expo.dev/accounts/yanny63/projects/lexi-vocabulary/builds/9fa7ecb1-9b4c-4980-8855-c24f62b21c73">Download for Android</a>
           </div>
           <div className='inner flashcard'>
             <small>Norwegian → Polish</small>
